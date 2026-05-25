@@ -1,0 +1,96 @@
+﻿<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3 col-lg-2 sidebar d-none d-md-block">
+            <h4 class="text-center mb-5 fw-bold"><i class="bi bi-airplane-fill me-2"></i>TRAVEL ADMIN</h4>
+            <nav class="nav flex-column">
+                <a class="nav-link active" href="#"><i class="bi bi-speedometer2 me-2"></i> Dashboard</a>
+                <a class="nav-link" href="#"><i class="bi bi-calendar-check me-2"></i> Reservations</a>
+                <a class="nav-link" href="#"><i class="bi bi-geo-alt me-2"></i> Tour Packages</a>
+                <a class="nav-link" href="#"><i class="bi bi-people me-2"></i> Customers</a>
+                <a class="nav-link" href="#"><i class="bi bi-ticket-perforated me-2"></i> Coupons</a>
+                <hr class="my-4" style="opacity: 0.2">
+                <a class="nav-link text-danger" href="#"><i class="bi bi-box-arrow-left me-2"></i> Logout</a>
+            </nav>
+        </div>
+
+        <div class="col-md-9 col-lg-10 main-content">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0">Recent Reservations</h2>
+                <input type="text" class="search-box" placeholder="Search reservations...">
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <div class="admin-card text-center mb-3">
+                        <small class="opacity-75">Total Bookings</small>
+                        <h3 class="fw-bold">1,284</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="admin-card text-center mb-3">
+                        <small class="opacity-75">Revenue</small>
+                        <h3 class="fw-bold text-success">$45,200</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="admin-card text-center mb-3">
+                        <small class="opacity-75">New Inquiries</small>
+                        <h3 class="fw-bold text-warning">12</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Package</th>
+                                <th>Services</th>
+                                <th>Status</th>
+                                <th class="text-end">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ali Aliyev</td>
+                                <td>ali@mail.com</td>
+                                <td>London Tour</td>
+                                <td>Food, Boarding</td>
+                                <td><span class="badge bg-success badge-status">Confirmed</span></td>
+                                <td class="text-end">
+                                    <a href="#" class="btn btn-sm btn-info btn-action text-white"><i class="bi bi-pencil"></i></a>
+                                    <a href="#" class="btn btn-sm btn-danger btn-action"><i class="bi bi-trash"></i></a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Leyla Mammadova</td>
+                                <td>leyla@mail.com</td>
+                                <td>Baku Weekend</td>
+                                <td>Sightseeing</td>
+                                <td><span class="badge bg-warning text-dark badge-status">Pending</span></td>
+                                <td class="text-end">
+                                    <a href="#" class="btn btn-sm btn-info btn-action text-white"><i class="bi bi-pencil"></i></a>
+                                    <a href="#" class="btn btn-sm btn-danger btn-action"><i class="bi bi-trash"></i></a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>john@example.com</td>
+                                <td>Istanbul Trip</td>
+                                <td>All Services</td>
+                                <td><span class="badge bg-danger badge-status">Cancelled</span></td>
+                                <td class="text-end">
+                                    <a href="#" class="btn btn-sm btn-info btn-action text-white"><i class="bi bi-pencil"></i></a>
+                                    <a href="#" class="btn btn-sm btn-danger btn-action"><i class="bi bi-trash"></i></a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

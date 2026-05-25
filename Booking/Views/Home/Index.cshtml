@@ -1,0 +1,78 @@
+﻿<div class="reservation-container">
+    <h1>Travel Reservation Form</h1>
+    <p class="subtitle">Please fill out the form to reserve your trip.</p>
+
+    <form asp-action="Complete" method="post">
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <input type="text" class="form-control" placeholder="Name" required>
+            </div>
+            <div class="col-md-6 mb-3">
+                <input type="text" class="form-control" placeholder="Lastname" required>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email" required>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label">Select Tour Package</label>
+            <select class="form-select" required>
+                <option value="" selected disabled>Choose your destination</option>
+                <option value="London">London</option>
+                <option value="Baku">Baku</option>
+                <option value="Istanbul">Istanbul</option>
+            </select>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label">What would you want to avail?</label>
+            <div class="row g-3">
+                <div class="col-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="boarding" name="Services" value="Boarding">
+                        <label class="form-check-label" for="boarding">Boarding</label>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="fooding" name="Services" value="Fooding">
+                        <label class="form-check-label" for="fooding">Fooding</label>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="sightseeing" name="Services" value="Sightseeing">
+                        <label class="form-check-label" for="sightseeing">Sightseeing</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label">Discount Coupon Code</label>
+            <div class="input-group">
+                <input type="text" class="form-control" placeholder="Enter coupon code">
+                <button class="btn btn-apply" type="button">Apply</button>
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label">Terms and Conditions</label>
+            <div class="d-flex gap-4">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="Terms" id="agree" required>
+                    <label class="form-check-label" for="agree">I Agree</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="Terms" id="disagree">
+                    <label class="form-check-label" for="disagree">I Disagree</label>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-complete">Complete Reservation</button>
+    </form>
+</div>
